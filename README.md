@@ -2,6 +2,13 @@
 
 **Computer vision · 96.7% reported accuracy**
 
+## Workflow
+
+![UFV · Crop vision evaluation workflow](workflow.svg)
+
+The public evaluator generates a confusion matrix from test rows only. It includes an illustrative dataset.
+
+
 The project used computer vision to recognize signs of crop disease. The original dataset, model weights, training framework and split manifest are not available in this public release. The aggregate accuracy alone cannot reconstruct individual predictions.
 
 ## Inspect classification errors
