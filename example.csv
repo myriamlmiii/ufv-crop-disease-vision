@@ -1,0 +1,17 @@
+image,group,split,true,pred
+01,a,train,clear,
+02,a,train,clear,
+03,b,train,spots,
+04,b,train,spots,
+05,c,train,yellowing,
+06,c,train,yellowing,
+07,d,val,clear,
+08,e,val,spots,
+09,f,test,clear,clear
+10,g,test,clear,clear
+11,h,test,clear,spots
+12,i,test,spots,spots
+13,j,test,spots,spots
+14,k,test,spots,yellowing
+15,l,test,yellowing,yellowing
+16,m,test,yellowing,yellowing
