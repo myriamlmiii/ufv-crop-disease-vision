@@ -1,6 +1,6 @@
 # UFV · Crop disease vision
 
-**Computer vision · 96.7% reported accuracy**
+**Computer vision for crop health**
 
 ## Workflow
 
